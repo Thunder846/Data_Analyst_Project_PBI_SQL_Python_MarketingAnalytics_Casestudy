@@ -18,6 +18,6 @@ SELECT
 FROM 
     dbo.customers as c  
 LEFT JOIN
-    dbo.geography as g  
+    dbo.products as g  
 ON 
     c.GeographyID = g.GeographyID;
